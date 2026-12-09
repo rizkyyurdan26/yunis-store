@@ -63,7 +63,7 @@ const categoryLabels = {
         class="mt-2 inline-flex h-9 w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-[#25D366]/35 bg-cream/35 px-2 text-[10px] font-semibold text-espresso transition hover:border-[#25D366]/70 hover:bg-[#25D366]/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#128C7E] sm:gap-2 sm:text-xs"
       >
         <Icon icon="mdi:whatsapp" class="size-4 shrink-0 text-[#25D366]" aria-hidden="true" />
-        Tanya melalui WhatsApp
+        Order by WA
       </a>
       <button
         v-else-if="showWhatsapp"
@@ -72,7 +72,7 @@ const categoryLabels = {
         class="mt-2 inline-flex h-9 w-full cursor-not-allowed items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-border bg-cream/30 px-2 text-[10px] font-semibold text-title sm:gap-2 sm:text-xs"
       >
         <Icon icon="mdi:whatsapp" class="size-4 shrink-0" aria-hidden="true" />
-        Tanya melalui WhatsApp
+        Order by WA
       </button>
     </div>
   </article>
